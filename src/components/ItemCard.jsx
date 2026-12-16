@@ -10,7 +10,9 @@ function ItemCard({ item }) {
       <p className="item-meta">
         <strong>Role:</strong> {item.role}
       </p>
-      <p className="item-highlight">{item.highlight}</p>
+      <p className="item-highlight">
+        <strong>Teams:</strong> {item.notableTeams}
+      </p>
       <Link to={`/items/${item.id}`} className="item-link">
         View Details
       </Link>

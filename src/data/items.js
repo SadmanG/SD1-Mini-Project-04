@@ -28,7 +28,7 @@ export const items = [
     name: "Shakib Al Hasan",
     country: "Bangladesh",
     role: "Spin All-Rounder",
-    notableTeams: "Kolkata Knight Riders, Rangpur Riders",
+    notableTeams: "Kolkata Knight Riders, Jamaica Tallawahs, Rangpur Riders",
     highlight: "Versatile left-arm spin all-rounder and long-time pillar of Bangladesh cricket. A dependable middle order of batting line up and most of the time initiator of spin attack in bowling department. This guy stayed on top of the ICC rankings of all-rounders for a very long time."
   },
   {
@@ -37,7 +37,7 @@ export const items = [
     country: "India",
     role: "Fast Bowler",
     notableTeams: "Mumbai Indians",
-    highlight: "Pinpoint death-over yorkers, awkward release, and control across all formats. He is often trusted for breaking a settled partnership with his sheer pace and accuracy."
+    highlight: "Pinpoint death-over yorkers, awkward release, and control across all formats. He is often trusted for breaking a settled partnership with his accuracy and sheer pace. If the batters who faced him once, were to talk about their nightmares, Bumrah for sure would be the boogeyman."
   },
   {
     id: 6,

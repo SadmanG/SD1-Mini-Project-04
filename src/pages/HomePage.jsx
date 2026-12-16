@@ -7,7 +7,7 @@ function HomePage() {
       <h1>Iconic Cricketers Collection</h1>
       <p className="welcome-text">
         Welcome to my collection of favourite iconic cricketers. Explore their
-        roles, teams, and standout highlights.
+        roles, teams and standout facts alongside memories.
       </p>
       <p className="collection-count">
         Total cricketers in collection: <strong>{items.length}</strong>
